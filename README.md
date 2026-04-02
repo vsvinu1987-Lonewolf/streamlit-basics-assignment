@@ -1,0 +1,1 @@
+A Streamlit app that displays a filtered sales summary and a line chart of product performance.
